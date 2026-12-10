@@ -4,7 +4,7 @@
 /* This testbench just instantiates the module and makes some convenient wires
    that can be driven / tested by the cocotb test.py.
 */
-module tt_um_Rixte_Hussing ();
+module tb ();
 
   // Dump the signals to a FST file. You can view it with gtkwave or surfer.
   initial begin
