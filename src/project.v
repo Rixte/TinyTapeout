@@ -20,6 +20,8 @@ module tt_um_Rixte_Hussing (
     wire vsync;
     wire video_active;
 
+    wire [9:0] pix_x;
+    wire [9:0] pix_y;
     wire [7:0] x = pix_x[9:2];
     wire [6:0] y = pix_y[8:2];
 
