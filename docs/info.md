@@ -7,10 +7,6 @@ You can also include images in this folder and reference them in the markdown. E
 512 kb in size, and the combined size of all images must be less than 1 MB.
 -->
 
-# Huss Huss Huss (Burger Version)
-
-A VGA-based pixel-art animation inspired by the "HUSS HUSS HUSS" burger-wrapping meme. The design displays a burger being wrapped in paper, accompanied by the text "HUSS HUSS HUSS".
-
 ## How it works
 
 The design uses Verilog to generate a 640×480 VGA display with 2-bit RGB colour channels.
@@ -36,16 +32,14 @@ An internal frame counter advances with each VGA refresh, controlling the wrappi
 
 The design can be tested using the TinyTapeout VGA Playground or a compatible VGA display setup.
 
-### Using the VGA Playground
-
+Using the VGA Playground
 1. Open the TinyTapeout VGA Playground.
 2. Load the project's Verilog source files, including `project.v` and `hvsync_generator.v`.
 3. Set the top-level module to the module defined in `project.v`.
 4. Run the simulation.
 5. Observe the animated burger-wrapping sequence.
 
-### Expected behaviour
-
+Expected behaviour
 - A dark blue background appears with a grey countertop.
 - A pixel-art burger is displayed on wrapping paper.
 - The paper progressively folds around the burger.
@@ -55,8 +49,7 @@ The design can be tested using the TinyTapeout VGA Playground or a compatible VG
 
 No user input is required.
 
-### Testing on hardware
-
+Testing on hardware
 Connect a compatible VGA output adapter, such as the TinyVGA PMOD, to the TinyTapeout board.
 
 The design uses the following output pins:
